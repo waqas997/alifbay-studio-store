@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap");
+:root{--ink:#17352b;--green:#0e6b4f;--gold:#e9a13b;--cream:#fff8ec;--muted:#5c6b64;--line:#e7ddcb}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;color:var(--ink);background:#fffdf8}
+a{text-decoration:none;color:inherit}
+.top{background:var(--ink);color:#f3e9d2;text-align:center;padding:9px 16px;font-size:14px}
+header{position:sticky;top:0;z-index:10;background:rgba(255,253,248,.96);border-bottom:1px solid var(--line)}
+.nav{max-width:1120px;margin:auto;display:flex;align-items:center;justify-content:space-between;padding:14px 20px;gap:16px}
+.logo{display:flex;align-items:center;gap:12px}
+.mark{width:46px;height:46px;border-radius:12px;background:var(--green);color:#fff;display:grid;place-items:center;font-size:26px}
+.logo b{font-size:22px;display:block;line-height:1}
+.logo small{font-size:11px;color:var(--muted);letter-spacing:.18em;text-transform:uppercase}
+.menu{display:flex;gap:26px}
+.menu a:hover{color:var(--green)}
+.btn{display:inline-block;background:var(--green);color:#fff;padding:12px 24px;border-radius:999px;border:0;cursor:pointer;font-family:inherit;font-size:16px}
+.btn.gold{background:var(--gold);color:#2b1c05;font-weight:bold}
+.btn:disabled{opacity:.6;cursor:wait}
+.hero{background:linear-gradient(160deg,#fdf3dd,#eef6ee 70%)}
+.hero-in{max-width:1120px;margin:auto;padding:60px 20px;display:grid;grid-template-columns:1.05fr .95fr;gap:44px;align-items:center}
+.eyebrow{color:var(--green);letter-spacing:.22em;text-transform:uppercase;font-size:13px;font-weight:bold}
+h1{font-size:clamp(38px,6vw,62px);line-height:1.05;margin:14px 0 18px}
+h1 em{color:var(--green)}
+.lead{font-size:19px;line-height:1.6;color:#3d4c45;max-width:540px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0}
+.pills span{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px}
+.covers{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.covers img{width:100%;border-radius:10px;box-shadow:0 14px 30px rgba(23,53,43,.22);aspect-ratio:3/4;object-fit:cover}
+.covers img:nth-child(2){transform:translateY(18px)}
+section{max-width:1120px;margin:auto;padding:52px 20px}
+.sec-head{text-align:center;max-width:640px;margin:0 auto 28px}
+h2{font-size:clamp(30px,4.5vw,42px);margin:10px 0 12px}
+.sec-head p{color:var(--muted);font-size:17px;line-height:1.6}
+.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin-bottom:28px}
+.filters button{font-family:inherit;font-size:15px;padding:9px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;cursor:pointer}
+.filters button.active{background:var(--green);color:#fff;border-color:var(--green)}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card:hover{box-shadow:0 16px 34px rgba(23,53,43,.14)}
+.card img{width:100%;aspect-ratio:3/4;object-fit:cover;background:var(--cream)}
+.card-body{padding:16px;display:flex;flex-direction:column;gap:7px;flex:1}
+.tag{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green);font-weight:bold}
+.card h3{font-size:19px;line-height:1.3}
+.card p{color:var(--muted);font-size:14.5px;line-height:1.5;flex:1}
+.row{display:flex;align-items:center;justify-content:space-between;margin-top:8px}
+.price{font-size:21px;font-weight:bold}
+.buy{background:var(--gold);color:#2b1c05;padding:9px 18px;border-radius:999px;font-size:15px;font-weight:bold;border:0;cursor:pointer;font-family:inherit}
+.buy:disabled{opacity:.6}
+.band{background:var(--ink);color:#f7efdd}
+.band-in{max-width:1120px;margin:auto;padding:54px 20px;display:grid;grid-template-columns:1fr 1fr;gap:40px}
+.band h2{color:#fff}
+.band p{line-height:1.65;color:#d8e2da;font-size:17px}
+.steps{display:grid;gap:14px}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:14px;padding:18px}
+.step b{color:var(--gold);font-size:18px}
+.step p{font-size:15.5px;margin-top:4px}
+footer{background:var(--ink);color:#cfdcd2;margin-top:20px}
+.foot{max-width:1120px;margin:auto;padding:42px 20px;display:flex;justify-content:space-between;gap:28px;flex-wrap:wrap}
+footer b{color:#fff;font-size:20px}
+footer a{display:block;margin-top:8px}
+footer p{margin-top:8px;max-width:320px;line-height:1.55}
+.small{text-align:center;padding:16px;border-top:1px solid rgba(255,255,255,.12);font-size:14px;color:#9db3a6}
+/* Admin */
+.admin{max-width:880px;margin:auto;padding:44px 20px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:22px}
+.panel h2{font-size:28px;margin:0 0 6px}
+.panel p{color:var(--muted);line-height:1.55}
+form{display:grid;gap:14px;margin-top:18px}
+label{font-size:15px;font-weight:bold;display:grid;gap:6px}
+input,select,textarea{font-family:inherit;font-size:16px;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:#fff;width:100%}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.msg{background:var(--cream);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:15px}
+.prod-row{display:flex;gap:14px;align-items:center;border-bottom:1px solid var(--line);padding:12px 0}
+.prod-row img{width:48px;height:64px;object-fit:cover;border-radius:6px}
+.prod-row div{flex:1}
+.prod-row small{color:var(--muted)}
+.del{background:#fff;border:1px solid #d9a7a7;color:#a33;padding:8px 14px;border-radius:999px;cursor:pointer;font-family:inherit}
+.center{text-align:center;padding:70px 20px}
+.center p{color:var(--muted);font-size:17px;line-height:1.6;max-width:520px;margin:12px auto 24px}
+@media(max-width:900px){.hero-in,.band-in{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}.menu{display:none}.two{grid-template-columns:1fr}}
+
+/* Book publisher site wala font style */
+h1,h2,.card h3,.cat h3,.logo b{font-family:'Playfair Display',Georgia,Cambria,'Times New Roman',serif}
+.eyebrow,.logo small,.tag{font-family:'Cinzel',serif}
+.btn,.buy,.filters button,input,select,textarea{font-family:'Plus Jakarta Sans',system-ui,sans-serif}

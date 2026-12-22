@@ -1,0 +1,1 @@
+{"dependencies":{"firebase":"^12.0.0","next":"^16.0.0","react":"^19.0.0","react-dom":"^19.0.0","stripe":"^18.0.0"},"name":"alifbay-studio-store","private":true,"scripts":{"build":"next build","dev":"next dev","start":"next start"},"version":"1.0.0"}
